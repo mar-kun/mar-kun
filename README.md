@@ -15,16 +15,24 @@
 
 ```yaml
 name: markun
+role: Frontend Engineer
+based_in: Japan
 age: 29
 current_position:
   - TLB (Transferred in Mar 2025)
   - TLE (Oct 2022 - Feb 2025)
+currently_working_on: Web application development
 
 background:
   - Acupuncturist & Massage Therapist (May 2019 - Sep 2022)
   - Graduated from Kokusai Shinkyu Vocational College (Apr 2019)
 
-interests: ["Drinking", "game"]
+licenses:
+  - Acupuncturist (National License)
+  - Massage Therapist (National License)
+
+interests: ["Whisky", "game"]
+fun_fact: "I can fix your stiff shoulders 💆"
 ```
 
 ---
