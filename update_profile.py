@@ -12,7 +12,7 @@ from pathlib import Path
 # ===== Edit here =====================================================
 USERNAME = "mar-kun"
 HEADER = "markun@mar-kun"
-BIRTHDAY = None          # e.g. "1997-05-01" -> Uptime is calculated automatically
+BIRTHDAY = "1997-06-30"          # e.g. "1997-05-01" -> Uptime is calculated automatically
 AGE_FALLBACK = "29 years"  # shown when BIRTHDAY is None
 
 SECTIONS = [
