@@ -20,8 +20,6 @@ SECTIONS = [
         ("Role", "Frontend Engineer"),
         ("Location", "Japan"),
         ("Uptime", "__UPTIME__"),
-        ("Position.Current", "TLB (since Mar 2025)"),
-        ("Position.Previous", "TLE (Oct 2022 - Feb 2025)"),
         ("Work", "Web application development"),
     ]),
     ("Skills", [
@@ -39,7 +37,7 @@ SECTIONS = [
         ("Licenses", "Acupuncturist, Massage Therapist"),
     ]),
     ("Personal", [
-        ("Hobbies", "Whisky, Games"),
+        ("Hobbies", "Games"),
         ("Fun fact", "I can fix your stiff shoulders"),
     ]),
 ]

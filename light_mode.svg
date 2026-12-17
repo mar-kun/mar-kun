@@ -1,58 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas,'Courier New',monospace" width="1088px" height="556px" font-size="16px">
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas,'Courier New',monospace" width="1088px" height="516px" font-size="16px">
 <style>
 .key{fill:#953800;} .value{fill:#0a3069;} .cc{fill:#c2cfde;}
 text,tspan{white-space:pre;}
 </style>
-<rect width="1088px" height="556px" fill="#f6f8fa" rx="15"/>
-<text x="30" y="76.0" fill="#24292f" class="ascii">
-<tspan x="30" y="76.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⣄⣤⣤⣤⣤⣀⡀⠀⢀⣠⣤⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
-<tspan x="30" y="96.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⠶⣛⣭⣿⣿⣿⣿⣿⣿⣿⣿⣷⣿⣿⣿⣿⣿⣿⣷⣷⣤⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
-<tspan x="30" y="116.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⠖⠏⠑⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
-<tspan x="30" y="136.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡾⣇⠁⠅⠁⢅⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⡀⠀⠀⠀⠀⠀⠀⠀</tspan>
-<tspan x="30" y="156.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⣀⣤⣴⣿⣿⣿⣥⣥⣵⣿⠉⢍⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡳⣄⠀⠀⠀⠀⠀⠀</tspan>
-<tspan x="30" y="176.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠛⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡟⠏⠃⠽⣇⠀⠀⠀⠀⠀</tspan>
-<tspan x="30" y="196.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⢠⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠛⢿⣇⠅⠁⠅⠹⡄⠀⠀⠀⠀</tspan>
-<tspan x="30" y="216.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⣰⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣿⣿⣧⣥⣽⣧⣿⡄⠀⠀⠀</tspan>
-<tspan x="30" y="236.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⢠⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⠄⠀</tspan>
-<tspan x="30" y="256.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠘⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣏⠙⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡄⠀⠀</tspan>
-<tspan x="30" y="276.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠟⠋⣉⣁⣭⣍⣙⠻⢷⣥⡙⠿⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀</tspan>
-<tspan x="30" y="296.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠙⠻⣿⡿⠉⠀⠹⣿⡿⢽⡟⠀⠛⢉⣵⠋⢻⣿⡳⡄⠙⣷⣤⣤⣝⡛⠛⢿⣿⣏⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀</tspan>
-<tspan x="30" y="316.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⢹⠅⠀⠈⢃⠙⠇⢽⡇⠀⠀⢸⣿⣿⣿⣿⡇⠀⢀⣿⠟⠛⠻⣿⣿⠟⣛⣛⣛⡛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠇⠀⠀</tspan>
-<tspan x="30" y="336.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠸⡅⠀⠠⠙⡄⠀⠈⢿⣄⠀⠀⠙⠛⠛⠋⠁⢀⣽⠟⠁⠀⢰⣿⠁⢨⡟⠙⣿⣿⢷⡄⠙⢿⣿⣿⣿⣿⣿⣿⣿⣿⠋⠀⠀⠀</tspan>
-<tspan x="30" y="356.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⢧⠀⠁⠁⢽⠀⠀⠁⠙⠿⣷⣥⣤⣤⣤⣴⠿⠋⠀⠁⠀⢹⡇⠀⢿⣿⣿⣿⣿⠁⠹⠁⢀⣿⣿⣿⣿⣿⣿⡟⠏⠀⠀⠀⠀</tspan>
-<tspan x="30" y="376.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠈⢣⡀⠀⢽⠀⠀⠁⠀⠁⠀⠁⠉⠉⠁⠁⠀⠀⠀⠉⠀⠙⣿⣄⠈⠙⠛⠛⠁⠀⠀⠀⣼⡿⢿⣿⣿⣿⡟⠁⠀⠀⠀⠀⠀</tspan>
-<tspan x="30" y="396.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠉⠙⢻⠀⠀⠀⠀⠀⠀⠀⠀⠄⠄⣀⣀⣀⠀⠀⠀⠀⠈⠻⢷⣤⣄⣀⣀⣀⣤⣿⠏⠁⢸⠿⠟⠉⠀⠀⠀⠀⠀⠀⠀</tspan>
-<tspan x="30" y="416.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⢧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⠀⠑⠤⢀⡀⠀⠀⠉⠉⠙⠛⠉⢩⠃⠀⢀⠟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
-<tspan x="30" y="436.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠳⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⠀⣱⢃⣠⠔⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
-<tspan x="30" y="456.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠳⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡴⠉⠁⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
-<tspan x="30" y="476.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⡤⠖⠟⣿⡷⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⡤⠖⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
-<tspan x="30" y="496.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⢀⡤⠟⠏⠁⠅⠁⠅⠹⡅⠁⠙⠳⠤⢄⣄⣀⣀⣤⠤⠒⠋⠉⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
+<rect width="1088px" height="516px" fill="#f6f8fa" rx="15"/>
+<text x="30" y="56.0" fill="#24292f" class="ascii">
+<tspan x="30" y="56.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⣄⣤⣤⣤⣤⣀⡀⠀⢀⣠⣤⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
+<tspan x="30" y="76.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⠶⣛⣭⣿⣿⣿⣿⣿⣿⣿⣿⣷⣿⣿⣿⣿⣿⣿⣷⣷⣤⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
+<tspan x="30" y="96.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⠖⠏⠑⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
+<tspan x="30" y="116.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡾⣇⠁⠅⠁⢅⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⡀⠀⠀⠀⠀⠀⠀⠀</tspan>
+<tspan x="30" y="136.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⣀⣤⣴⣿⣿⣿⣥⣥⣵⣿⠉⢍⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡳⣄⠀⠀⠀⠀⠀⠀</tspan>
+<tspan x="30" y="156.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠛⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡟⠏⠃⠽⣇⠀⠀⠀⠀⠀</tspan>
+<tspan x="30" y="176.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⢠⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠛⢿⣇⠅⠁⠅⠹⡄⠀⠀⠀⠀</tspan>
+<tspan x="30" y="196.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⣰⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣿⣿⣧⣥⣽⣧⣿⡄⠀⠀⠀</tspan>
+<tspan x="30" y="216.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⢠⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⠄⠀</tspan>
+<tspan x="30" y="236.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠘⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣏⠙⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡄⠀⠀</tspan>
+<tspan x="30" y="256.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠟⠋⣉⣁⣭⣍⣙⠻⢷⣥⡙⠿⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀</tspan>
+<tspan x="30" y="276.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠙⠻⣿⡿⠉⠀⠹⣿⡿⢽⡟⠀⠛⢉⣵⠋⢻⣿⡳⡄⠙⣷⣤⣤⣝⡛⠛⢿⣿⣏⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀</tspan>
+<tspan x="30" y="296.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⢹⠅⠀⠈⢃⠙⠇⢽⡇⠀⠀⢸⣿⣿⣿⣿⡇⠀⢀⣿⠟⠛⠻⣿⣿⠟⣛⣛⣛⡛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠇⠀⠀</tspan>
+<tspan x="30" y="316.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠸⡅⠀⠠⠙⡄⠀⠈⢿⣄⠀⠀⠙⠛⠛⠋⠁⢀⣽⠟⠁⠀⢰⣿⠁⢨⡟⠙⣿⣿⢷⡄⠙⢿⣿⣿⣿⣿⣿⣿⣿⣿⠋⠀⠀⠀</tspan>
+<tspan x="30" y="336.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⢧⠀⠁⠁⢽⠀⠀⠁⠙⠿⣷⣥⣤⣤⣤⣴⠿⠋⠀⠁⠀⢹⡇⠀⢿⣿⣿⣿⣿⠁⠹⠁⢀⣿⣿⣿⣿⣿⣿⡟⠏⠀⠀⠀⠀</tspan>
+<tspan x="30" y="356.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠈⢣⡀⠀⢽⠀⠀⠁⠀⠁⠀⠁⠉⠉⠁⠁⠀⠀⠀⠉⠀⠙⣿⣄⠈⠙⠛⠛⠁⠀⠀⠀⣼⡿⢿⣿⣿⣿⡟⠁⠀⠀⠀⠀⠀</tspan>
+<tspan x="30" y="376.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠉⠙⢻⠀⠀⠀⠀⠀⠀⠀⠀⠄⠄⣀⣀⣀⠀⠀⠀⠀⠈⠻⢷⣤⣄⣀⣀⣀⣤⣿⠏⠁⢸⠿⠟⠉⠀⠀⠀⠀⠀⠀⠀</tspan>
+<tspan x="30" y="396.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⢧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⠀⠑⠤⢀⡀⠀⠀⠉⠉⠙⠛⠉⢩⠃⠀⢀⠟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
+<tspan x="30" y="416.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠳⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⠀⣱⢃⣠⠔⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
+<tspan x="30" y="436.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠳⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡴⠉⠁⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
+<tspan x="30" y="456.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⡤⠖⠟⣿⡷⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⡤⠖⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
+<tspan x="30" y="476.0" textLength="480.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⢀⡤⠟⠏⠁⠅⠁⠅⠹⡅⠁⠙⠳⠤⢄⣄⣀⣀⣤⠤⠒⠋⠉⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
 </text>
 <text x="540.0" y="46" fill="#24292f">
 <tspan x="540.0" y="46" textLength="518.4" lengthAdjust="spacingAndGlyphs">markun@mar-kun -——————————————————————————————————————</tspan>
 <tspan x="540.0" y="66" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Role</tspan>:<tspan class="cc"> .............................. </tspan><tspan class="value">Frontend Engineer</tspan></tspan>
 <tspan x="540.0" y="86" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Location</tspan>:<tspan class="cc"> ...................................... </tspan><tspan class="value">Japan</tspan></tspan>
-<tspan x="540.0" y="106" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Uptime</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">29 years, 5 months, 16 days</tspan></tspan>
-<tspan x="540.0" y="126" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Position.Current</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">TLB (since Mar 2025)</tspan></tspan>
-<tspan x="540.0" y="146" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Position.Previous</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">TLE (Oct 2022 - Feb 2025)</tspan></tspan>
-<tspan x="540.0" y="166" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Work</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">Web application development</tspan></tspan>
-<tspan x="540.0" y="186" textLength="518.4" lengthAdjust="spacingAndGlyphs">- Skills -————————————————————————————————————————————</tspan>
-<tspan x="540.0" y="206" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Languages.Programming</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">TypeScript, JavaScript</tspan></tspan>
-<tspan x="540.0" y="226" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Languages.Markup</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">HTML, CSS, Sass</tspan></tspan>
-<tspan x="540.0" y="246" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Frameworks</tspan>:<tspan class="cc"> ........................... </tspan><tspan class="value">React, Next.js</tspan></tspan>
-<tspan x="540.0" y="266" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Libraries</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">React Query, Radix UI, React Hook Form</tspan></tspan>
-<tspan x="540.0" y="286" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Tools.Dev</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">Git, GitHub Actions, ESLint, Storybook</tspan></tspan>
-<tspan x="540.0" y="306" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Tools.Other</tspan>:<tspan class="cc"> ....... </tspan><tspan class="value">Figma, Sentry, Google Apps Script</tspan></tspan>
-<tspan x="540.0" y="326" textLength="518.4" lengthAdjust="spacingAndGlyphs">- Background -————————————————————————————————————————</tspan>
-<tspan x="540.0" y="346" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Career</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">Acupuncturist &amp; Massage Therapist</tspan></tspan>
-<tspan x="540.0" y="366" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Period</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">May 2019 - Sep 2022</tspan></tspan>
-<tspan x="540.0" y="386" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">School</tspan>:<tspan class="cc"> ........... </tspan><tspan class="value">Kokusai Shinkyu Vocational College</tspan></tspan>
-<tspan x="540.0" y="406" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Licenses</tspan>:<tspan class="cc"> ........... </tspan><tspan class="value">Acupuncturist, Massage Therapist</tspan></tspan>
-<tspan x="540.0" y="426" textLength="518.4" lengthAdjust="spacingAndGlyphs">- Personal -——————————————————————————————————————————</tspan>
-<tspan x="540.0" y="446" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Hobbies</tspan>:<tspan class="cc"> ............................... </tspan><tspan class="value">Whisky, Games</tspan></tspan>
-<tspan x="540.0" y="466" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Fun fact</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">I can fix your stiff shoulders</tspan></tspan>
-<tspan x="540.0" y="486" textLength="518.4" lengthAdjust="spacingAndGlyphs">- GitHub Stats -——————————————————————————————————————</tspan>
-<tspan x="540.0" y="506" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Repos</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">5</tspan> | <tspan class="key">Stars</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">0</tspan></tspan>
-<tspan x="540.0" y="526" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Commits</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">72</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">0</tspan></tspan>
+<tspan x="540.0" y="106" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Uptime</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">29 years, 5 months, 17 days</tspan></tspan>
+<tspan x="540.0" y="126" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Work</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">Web application development</tspan></tspan>
+<tspan x="540.0" y="146" textLength="518.4" lengthAdjust="spacingAndGlyphs">- Skills -————————————————————————————————————————————</tspan>
+<tspan x="540.0" y="166" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Languages.Programming</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">TypeScript, JavaScript</tspan></tspan>
+<tspan x="540.0" y="186" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Languages.Markup</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">HTML, CSS, Sass</tspan></tspan>
+<tspan x="540.0" y="206" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Frameworks</tspan>:<tspan class="cc"> ........................... </tspan><tspan class="value">React, Next.js</tspan></tspan>
+<tspan x="540.0" y="226" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Libraries</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">React Query, Radix UI, React Hook Form</tspan></tspan>
+<tspan x="540.0" y="246" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Tools.Dev</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">Git, GitHub Actions, ESLint, Storybook</tspan></tspan>
+<tspan x="540.0" y="266" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Tools.Other</tspan>:<tspan class="cc"> ....... </tspan><tspan class="value">Figma, Sentry, Google Apps Script</tspan></tspan>
+<tspan x="540.0" y="286" textLength="518.4" lengthAdjust="spacingAndGlyphs">- Background -————————————————————————————————————————</tspan>
+<tspan x="540.0" y="306" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Career</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">Acupuncturist &amp; Massage Therapist</tspan></tspan>
+<tspan x="540.0" y="326" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Period</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">May 2019 - Sep 2022</tspan></tspan>
+<tspan x="540.0" y="346" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">School</tspan>:<tspan class="cc"> ........... </tspan><tspan class="value">Kokusai Shinkyu Vocational College</tspan></tspan>
+<tspan x="540.0" y="366" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Licenses</tspan>:<tspan class="cc"> ........... </tspan><tspan class="value">Acupuncturist, Massage Therapist</tspan></tspan>
+<tspan x="540.0" y="386" textLength="518.4" lengthAdjust="spacingAndGlyphs">- Personal -——————————————————————————————————————————</tspan>
+<tspan x="540.0" y="406" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Hobbies</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">Games</tspan></tspan>
+<tspan x="540.0" y="426" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Fun fact</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">I can fix your stiff shoulders</tspan></tspan>
+<tspan x="540.0" y="446" textLength="518.4" lengthAdjust="spacingAndGlyphs">- GitHub Stats -——————————————————————————————————————</tspan>
+<tspan x="540.0" y="466" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Repos</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">8</tspan> | <tspan class="key">Stars</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">0</tspan></tspan>
+<tspan x="540.0" y="486" textLength="518.4" lengthAdjust="spacingAndGlyphs"><tspan class="key">Commits</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">72</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">0</tspan></tspan>
 </text></svg>
